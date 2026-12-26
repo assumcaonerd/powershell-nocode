@@ -32,3 +32,11 @@ cd powershell-nocode
 cargo build --release
 ```
 
+
+## Uninstall (One-Line)
+```powershell
+irm https://raw.githubusercontent.com/assumcaonerd/powershell-nocode/main/uninstall.ps1 | iex
+```
+
+## License
+Distributed under the MIT License. See `LICENSE` for more information.
