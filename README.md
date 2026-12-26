@@ -1,4 +1,6 @@
-﻿# PSAI — PowerShell No-Code
+﻿![PSAI — PowerShell No-Code](banner.jpeg)
+
+# PSAI — PowerShell No-Code
 
 Control Windows PowerShell using natural language (plain English or Portuguese) instead of memorizing technical syntax. Built in **Rust** and powered by the free **Google Gemini API**.
 
@@ -40,3 +42,4 @@ irm https://raw.githubusercontent.com/assumcaonerd/powershell-nocode/main/uninst
 
 ## License
 Distributed under the MIT License. See `LICENSE` for more information.
+
